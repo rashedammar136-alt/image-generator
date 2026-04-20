@@ -12,4 +12,4 @@ python main.py
 - Simple images
 - Charts
 - Fractals
-- 3D plots
+- 3D plots$ git add .
